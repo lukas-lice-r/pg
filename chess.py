@@ -47,15 +47,15 @@ class Pawn(Piece):
         moves = []
 
         if self.color == 'white':
-            moves.append((row - 1, col))
+            moves.append((row + 1, col))
 
-            if row == 6:
+            if row == 2:
                 moves.append((row - 2, col))
 
         else:
-            moves.append((row + 1, col))
+            moves.append((row - 1, col))
 
-            if row == 1:
+            if row == 7:
                 moves.append((row + 2, col))
 
         final_moves = []
